@@ -21,3 +21,5 @@ When you first launch it, VSW will try to determine the location of valheim_serv
 
 Finally, the Log tab of the main window just shows a running list of events related to the VSW app and any running servers:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
+
+I've tried to squash as many bugs as I can prior to release, but there are probably still some lingering. It might be a good idea to also run [Valheim Save Shield](https://github.com/Razzmatazzz/ValheimSaveShield) to make sure you don't lose any data due to a save corruption.
