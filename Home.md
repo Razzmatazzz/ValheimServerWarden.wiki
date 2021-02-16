@@ -1,0 +1,23 @@
+Valheim Server Warden simplifies the process of hosting a dedicated server on your Windows PC. Rather than editing batch files and keeping a console window open constantly, VSW provides a GUI to manage one or more server instances, minimizes to the system tray to get out of your way, and provides information about the status of the server.
+
+When you first start the .exe, you'll be presented with the main window:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-none.png)
+
+Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. With the server selected, there are some additional options enabled in the context menu:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-one-context.png)
+
+If you select "Start", the server will start with the settings you have provided. The context menu options also change accordingly:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-running.png)
+
+If you click "Details", a new server details window opens:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details.png)
+
+This window allows you to edit all the server settings an displays additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window.
+
+Back at the main window, the settings tab contains the settings for VSW:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
+
+When you first launch it, VSW will try to determine the location of valheim_server.exe automatically, but you might have to set it manually. You can disable checking for VSW updates if you want to. You can also choose between the light and dark themes.
+
+Finally, the Log tab of the main window just shows a running list of events related to the VSW app and any running servers:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
