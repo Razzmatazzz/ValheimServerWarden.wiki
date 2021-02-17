@@ -12,7 +12,7 @@ If you select "Start", the server will start with the settings you have provided
 If you click "Details", a new server details window opens:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details.png)
 
-This window allows you to edit all the server settings an displays additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window.
+This window allows you to edit all the server settings an displays additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window. You can get SteamIDs for any connected players by right-clicking on their player row and clicking the copy option.
 
 Back at the main window, the settings tab contains the settings for VSW:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
