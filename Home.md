@@ -3,7 +3,7 @@ Valheim Server Warden simplifies the process of hosting a dedicated server on yo
 When you first start the .exe, you'll be presented with the main window:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-none.png)
 
-Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. With the server selected, there are some additional options enabled in the context menu:
+Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. [Make sure you set up port forwarding with your router!](https://portforward.com/valheim/)! With the server selected, there are some additional options enabled in the context menu:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-one-context.png)
 
 If you select "Start", the server will start with the settings you have provided. The context menu options also change accordingly:
@@ -17,7 +17,7 @@ This window allows you to edit all the server settings an displays additional in
 Back at the main window, the settings tab contains the settings for VSW:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
 
-When you first launch it, VSW will try to determine the location of valheim_server.exe automatically, but you might have to set it manually. You can disable checking for VSW updates if you want to. You can also choose between the light and dark themes.
+When you first launch it, VSW will try to determine the location of valheim_server.exe automatically, but you might have to set it manually. If VSW doesn't find the dedicated server but it does find Steam, it will ask if you want to ask Steam to install the dedicated server. You can disable checking for VSW app updates if you want to. You can also choose between the light and dark themes.
 
 Finally, the Log tab of the main window just shows a running list of events related to the VSW app and any running servers:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
