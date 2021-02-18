@@ -3,7 +3,7 @@ Valheim Server Warden simplifies the process of hosting a dedicated server on yo
 When you first start the .exe, you'll be presented with the main window:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-none.png)
 
-Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. [Make sure you set up port forwarding with your router!](https://portforward.com/valheim/)! With the server selected, there are some additional options enabled in the context menu:
+Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. [Make sure you set up port forwarding with your router](https://portforward.com/valheim/)! With the server selected, there are some additional options enabled in the context menu:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-one-context.png)
 
 If you select "Start", the server will start with the settings you have provided. The context menu options also change accordingly:
