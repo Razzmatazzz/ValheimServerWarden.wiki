@@ -37,7 +37,7 @@ The top box is where you paste your webhook URL. You can customize the text of a
 Back at the main window, the settings tab contains the settings for VSW:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
 
-When you first launch it, VSW will try to determine the location of valheim_server.exe automatically, but you might have to set it manually. If VSW doesn't find the dedicated server but it does find Steam, it will ask if you want to ask Steam to install the dedicated server. You can disable checking for VSW app updates if you want to. You can also choose between the light and dark themes.
+This is where you can manually set the location of valheim_server.exe. You can disable checking for VSW app updates if you want to. You can also choose between the light and dark themes for the app.
 
 Finally, the Log tab of the main window just shows a running list of events related to the VSW app and any running servers:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
