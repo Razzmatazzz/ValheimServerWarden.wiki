@@ -21,7 +21,18 @@ If you select "Start", the server will start with the settings you have provided
 If you click "Details", a new server details window opens:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details.png)
 
-This window allows you to edit all the server settings an displays additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window. You can get SteamIDs for any connected players by right-clicking on their player row and clicking the copy option.
+This window allows you to edit all the server settings and provides additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window. If you enable the "Restart every X hours" option, the server will automatically restart after that much time has passed unless any players are connected. If one or more players are connected, the server will automatically restart once the last player disconnects. 
+
+The "Connect" button to the left of the view log button allows you to connect to the server if you're running the client and the server on the same computer. If you right-click the Connect button, you get the options to copy a Steam join link to the server that you can share with others or to check external connectivity for the server to verify that you've set up port forwarding correctly.
+
+To the right of the Connect button, there's the Discord button (discussed below) and possibly a SteamCMD button. The SteamCMD button is only visible if you installed the dedicated server via SteamCMD and allows you to update the dedicated server via SteamCMD.
+
+You can get SteamIDs for any connected players by right-clicking on the player and clicking the copy option.
+
+The Discord Webhooks button allows you to [send messages to a Discord text channel](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) when certain events occur on the server. Clicking the button brings up this window:
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-discord-webhooks.png)
+
+The top box is where you paste your webhook URL. You can customize the text of any message by editing in the boxes below. If the webhook URL is left blank, webhooks are disabled. If the message for a particular event is blank, no message will be sent for that event. Be sure to click "Save" when you're done to retain your changes.
 
 Back at the main window, the settings tab contains the settings for VSW:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
