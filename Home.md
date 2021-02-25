@@ -7,7 +7,9 @@
 # How to use
 Valheim Server Warden simplifies the process of hosting a dedicated server on your Windows PC. Rather than editing batch files and keeping a console window open constantly, VSW provides a GUI to manage one or more server instances, minimizes to the system tray to get out of your way, and provides information about the status of the server.
 
-When you first start the .exe, you'll be presented with the main window:
+When you first start the .exe, the app will attempt to location an existing installation of Valheim dedicated server. If it is unable to locate an installation, it will ask if you want to install the dedicated server. If VSW detects steam is installed, you'll have the option to install the dedicated server via Steam, SteamCMD, or just skip installation and set your dedicated server installation location manually. If you use the SteamCMD method, you'll be given the opportunity to either location an existing installation of SteamCMD or download and install it to a folder of your choosing.
+
+Once you've installed the dedicated server (or opted to set the location manually), you'll be presented with the main window:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-none.png)
 
 Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. [Make sure you set up port forwarding with your router](https://portforward.com/valheim/)! With the server selected, there are some additional options enabled in the context menu:
