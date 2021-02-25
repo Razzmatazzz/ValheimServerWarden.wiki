@@ -4,7 +4,7 @@
 3. Unzip the VSW app files wherever you want.
 4. Run Valheim Server Warden.exe
 
-#How to use
+# How to use
 Valheim Server Warden simplifies the process of hosting a dedicated server on your Windows PC. Rather than editing batch files and keeping a console window open constantly, VSW provides a GUI to manage one or more server instances, minimizes to the system tray to get out of your way, and provides information about the status of the server.
 
 When you first start the .exe, you'll be presented with the main window:
