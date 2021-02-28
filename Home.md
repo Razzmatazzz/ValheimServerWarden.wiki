@@ -15,11 +15,8 @@ Once you've installed the dedicated server (or opted to set the location manuall
 Right-click the empty server list, and click "Add" to add your first server. A new server with some default values will be added. You can change those default values from this screen if you want. [Make sure you set up port forwarding with your router](https://portforward.com/valheim/)! With the server selected, there are some additional options enabled in the context menu:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-one-context.png)
 
-If you select "Start", the server will start with the settings you have provided. The context menu options also change accordingly:
-![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-running.png)
-
 If you click "Details", a new server details window opens:
-![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details.png)
+![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details-status.png)
 
 This window allows you to edit all the server settings and provides additional information about the status of the server, including the names and steamids of all connected players. If you enable Autostart for a server, it will automatically start when the application is started. If you enable the logging option for a server, a log file containing all the regular server console window output will be created in the same folder as the VSW executable. You can view a server log by clicking the log button at the top of the details window or through the context menu of the main window. If you enable the "Restart every X hours" option, the server will automatically restart after that much time has passed unless any players are connected. If one or more players are connected, the server will automatically restart once the last player disconnects. 
 
