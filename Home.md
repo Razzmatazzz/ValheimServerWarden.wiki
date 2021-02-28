@@ -31,7 +31,7 @@ The Discord Webhooks button allows you to [send messages to a Discord text chann
 
 The top box is where you paste your webhook URL. You can customize the text of any message by editing in the boxes below. If the webhook URL is left blank, webhooks are disabled. If the message for a particular event is blank, no message will be sent for that event. Be sure to click "Save" when you're done to retain your changes.
 
-Switching to the Settings tab:
+On the Settings tab of the server details window:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-details-settings.png)
 
 The top group of options are the standard Valheim dedicated server options that are used as command line parameters when starting the server. Specifying a Save Folder is optional; if you leave it blank, the dedicated server uses the default path of %userprofile%/appdata/locallow/irongate/valheim.
@@ -43,7 +43,7 @@ The management settings give you some additional functionality. If you enable Au
 Back at the main window, the settings tab contains the settings for VSW:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-settings.png)
 
-This is where you can manually set the location of valheim_server.exe. You can disable checking for VSW app updates if you want to. You can also choose between the light and dark themes for the app.
+This is where you can manually set the default location of valheim_server.exe. If you plan to install/update servers using SteamCMD, you can set the path for SteamCMD here as well. You can disable checking for VSW app updates if you want to. You can also choose between the light and dark themes for the app.
 
 Finally, the Log tab of the main window just shows a running list of events related to the VSW app and any running servers:
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
