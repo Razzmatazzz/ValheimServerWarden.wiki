@@ -49,3 +49,6 @@ Finally, the Log tab of the main window just shows a running list of events rela
 ![](https://github.com/Razzmatazzz/ValheimServerWarden/blob/main/images/vsw-main-log.png)
 
 I've tried to squash as many bugs as I can prior to release, but there are probably still some lingering. It might be a good idea to also run [Valheim Save Shield](https://github.com/Razzmatazzz/ValheimSaveShield) to make sure you don't lose any data due to a save corruption.
+
+# How to update
+When you download a new version from the [https://github.com/Razzmatazzz/ValheimServerWarden/releases](releases page), put all the files from the .zip archive in the same folder you currently have VSW installed, overwriting all existing files. Installing to a different folder will likely reset all your settings to default.
